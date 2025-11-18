@@ -1,0 +1,73 @@
+\documentclass[12pt,openany]{book}      % paper size is in preamble.sty
+
+%\usepackage[utf8x]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{titling}
+
+%%%%%%%%%% BOOK INFORMATION %%%%%%%%%%
+\newcommand{\authorname}{Elizeu Xavier}
+\newcommand{\booktitle}{Sobre o quê?}
+\newcommand{\subtitle}{Ensaios reunidos de William Hazlitt}
+\newcommand{\publisher}{Editora Livraria Danúbio}
+\newcommand{\editionyear}{2025}
+\newcommand{\isbn}{978-3-16-148410-0}   % replace this with your own ISBN
+\title{\booktitle}
+\author{\authorname}
+\usepackage{graphicx}  % Pacote para inserir imagens
+
+\usepackage{misc/options}
+
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+
+%---------------------------------------------------------------
+% CABEÇALHO VERSÃO
+%---------------------------------------------------------------
+%\fancypagestyle{beta}{
+%  \fancyhf{}
+%  \fancyhead[C]{\color{gray}\textsc{Versão Beta — ${\today}$}}
+%  \fancyfoot[C]{\thepage}
+%  \renewcommand{\headrulewidth}{0pt}
+%}
+
+%\AtBeginDocument{\thispagestyle{beta}\pagestyle{beta}}
+%---------------------------------------------------------------
+
+\begin{document}
+
+% VERSIONAMENTO
+
+%--------------
+\input{frontmatter/capa3}
+\frontmatter
+
+\input{frontmatter/titlepage}
+\input{frontmatter/dedicatoria}
+\input{frontmatter/copyrightpage}
+\input{frontmatter/preface}
+\input{frontmatter/tocpage}
+
+\mainmatter
+\pagestyle{fancy}
+
+% CAPÍTULOS
+\input{03_Edicao/On the love of life.tex}
+\input{03_Edicao/On the past and future.tex}
+\input{03_Edicao/On the periodical essayists.tex}
+\input{03_Edicao/On the pleasure of hating.tex}
+\input{03_Edicao/On the pleasure of painting.tex}
+\input{03_Edicao/On thought and action.tex}
+\input{03_Edicao/On will-making.tex}
+\input{03_Edicao/The Indian jugglers.tex}
+\input{03_Edicao/Why distant objects please.tex}
+\input{03_Edicao/A farewell to essay writing.tex}
+
+
+%-------------------------------------------------------
+\mainmatter
+\pagestyle{fancy}
+
+% \input{frontmatter/StatioUltima}
+
+
+\end{document}

@@ -1,0 +1,73 @@
+\documentclass[12pt,openany]{book}      % paper size is in preamble.sty
+
+%\usepackage[utf8x]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{titling}
+
+%%%%%%%%%% BOOK INFORMATION %%%%%%%%%%
+\newcommand{\authorname}{Elizeu Xavier}
+\newcommand{\booktitle}{Sobre o quê?}
+\newcommand{\subtitle}{Ensaios reunidos de William Hazlitt}
+\newcommand{\publisher}{Editora Livraria Danúbio}
+\newcommand{\editionyear}{2025}
+\newcommand{\isbn}{978-3-16-148410-0}   % replace this with your own ISBN
+\title{\booktitle}
+\author{\authorname}
+\usepackage{graphicx}  % Pacote para inserir imagens
+
+\usepackage{misc/options}
+
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+
+%---------------------------------------------------------------
+% CABEÇALHO VERSÃO
+%---------------------------------------------------------------
+%\fancypagestyle{beta}{
+%  \fancyhf{}
+%  \fancyhead[C]{\color{gray}\textsc{Versão Beta — ${\today}$}}
+%  \fancyfoot[C]{\thepage}
+%  \renewcommand{\headrulewidth}{0pt}
+%}
+
+%\AtBeginDocument{\thispagestyle{beta}\pagestyle{beta}}
+%---------------------------------------------------------------
+
+\begin{document}
+
+% VERSIONAMENTO
+
+%--------------
+\input{frontmatter/capa}
+\frontmatter
+
+\input{frontmatter/titlepage}
+\input{frontmatter/dedicatoria}
+\input{frontmatter/copyrightpage}
+\input{frontmatter/preface}
+\input{frontmatter/tocpage}
+
+\mainmatter
+\pagestyle{fancy}
+
+% CAPÍTULOS
+\input{03_Edicao/Elia and Geoffrey Crayon.tex}
+\input{03_Edicao/Hot and cold.tex}
+\input{03_Edicao/My first acquaintance with poets.tex}
+\input{03_Edicao/Of persons one would wish to have seen.tex}
+\input{03_Edicao/On a sun-dial.tex}
+\input{03_Edicao/On actors and acting.tex}
+\input{03_Edicao/On common-place critics.tex}
+\input{03_Edicao/On criticism.tex}
+\input{03_Edicao/On depth and superficiality.tex}
+\input{03_Edicao/On familiar style.tex}
+
+
+%-------------------------------------------------------
+\mainmatter
+\pagestyle{fancy}
+
+% \input{frontmatter/StatioUltima}
+
+
+\end{document}

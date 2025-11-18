@@ -1,0 +1,11 @@
+\babel@toc {brazilian}{}\relax 
+\contentsline {chapter}{\numberline {I}No amor da vida}{1}{}%
+\contentsline {chapter}{\numberline {II}No passado e no futuro}{6}{}%
+\contentsline {chapter}{\numberline {III}Sobre os ensaístas periódicos}{18}{}%
+\contentsline {chapter}{\numberline {IV}Sobre o prazer de odiar}{37}{}%
+\contentsline {chapter}{\numberline {V}Sobre o prazer de pintar}{50}{}%
+\contentsline {chapter}{\numberline {VI}Sobre pensamento e ação}{71}{}%
+\contentsline {chapter}{\numberline {VII}Sobre fazer testamento}{86}{}%
+\contentsline {chapter}{\numberline {VIII}Os malabaristas indianos}{96}{}%
+\contentsline {chapter}{\numberline {IX}Por que objetos distantes agradam}{112}{}%
+\contentsline {chapter}{\numberline {X}Um adeus à redação}{124}{}%

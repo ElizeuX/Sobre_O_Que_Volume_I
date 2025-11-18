@@ -1,0 +1,11 @@
+\babel@toc {brazilian}{}\relax 
+\contentsline {chapter}{\numberline {I}Na moda}{1}{}%
+\contentsline {chapter}{\numberline {II}Sobre gênio e bom senso}{8}{}%
+\contentsline {chapter}{\numberline {III}Em uma viagem}{33}{}%
+\contentsline {chapter}{\numberline {IV}Na boa natureza}{44}{}%
+\contentsline {chapter}{\numberline {V}Sobre o gosto}{51}{}%
+\contentsline {chapter}{\numberline {VI}Sobre viver para si mesmo}{55}{}%
+\contentsline {chapter}{\numberline {VII}Sobre pessoas com uma ideia}{69}{}%
+\contentsline {chapter}{\numberline {VIII}Sobre a diferença entre escrever e falar}{82}{}%
+\contentsline {chapter}{\numberline {IX}Sobre o medo da morte}{106}{}%
+\contentsline {chapter}{\numberline {X}Na ignorância dos eruditos}{118}{}%

@@ -1,0 +1,9 @@
+\babel@toc {brazilian}{}\relax 
+\contentsline {chapter}{\numberline {I}Sobre um relógio de sol}{1}{}%
+\contentsline {chapter}{\numberline {II}Um país se faz com homens e livros}{12}{}%
+\contentsline {chapter}{\numberline {III}Gauguin e as morenas tropicanas}{14}{}%
+\contentsline {chapter}{\numberline {IV}Capela das Cabeças}{17}{}%
+\contentsline {chapter}{\numberline {V}Vila Forte de Piratininga}{19}{}%
+\contentsline {chapter}{\numberline {VI}A Terra das Coxinhas}{21}{}%
+\contentsline {chapter}{\numberline {VII}Bandido bom é bandido contabilizado}{24}{}%
+\contentsline {chapter}{\numberline {VIII}Entre Profetas e Sopas Enlatadas}{27}{}%
